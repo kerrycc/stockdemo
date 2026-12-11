@@ -8,9 +8,11 @@ from anthropic import Anthropic
 # 1. 設定你的追蹤標的與持有股數
 portfolio = {
     "0056.TW": {"name": "元大高股息", "shares": 19000},
-    "2887.TW": {"name": "台新新光金", "shares": 36170},
+    "00878.TW": {"name": "國泰永續高股息", "shares": 3000},
+    "009816.TW": {"name": "凱基台灣TOP50", "shares": 5000},
+    "2887.TW": {"name": "台新新光金", "shares": 38170},
     "2542.TW": {"name": "興富發", "shares": 3000},
-    "3617.TW": {"name": "碩天", "shares": 0}
+    "3617.TW": {"name": "碩天", "shares": 4000}
 }
 
 def fetch_stock_data():
